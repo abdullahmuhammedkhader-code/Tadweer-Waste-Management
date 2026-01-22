@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tadweer</title>
+  <link rel="icon" href="./logo.png">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BBH+Bartle&family=Ewert&family=New+Rocker&family=Oswald:wght@200..700&family=Outfit:wght@100..900&family=Roboto+Slab:wght@100..900&family=Rye&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="bg-gray-100">
+  <Div>
+    <nav class="bg-black text-white ">
+      <div class="max-w-7xl mx-auto px-4">
+
+        <div class="flex justify-between items-center h-16">
+
+          <!-- Logo -->
+          <div class="text-xl font-bold">
+            <img width="90px" src="./logo.png" alt="">
+          </div>
+
+          <!-- Hidden Checkbox -->
+          <input type="checkbox" id="menu-toggle" class="hidden peer" />
+
+          <!-- Hamburger Button -->
+          <label for="menu-toggle" class="md:hidden cursor-pointer">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </label>
+
+          <!-- Desktop Menu -->
+          <div class="hidden md:flex space-x-8 ">
+            <a href="#" class="hover:text-gray-400">Why Tadweer</a>
+            <a href="#" class="hover:text-gray-400">Services</a>
+            <a href="#" class="hover:text-gray-400">Blog</a>
+            <a href="#" class="hover:text-gray-400">Contact</a>
+          </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="hidden peer-checked:block md:hidden flex flex-col space-y-2 pb-4">
+          <a href="#" class="px-2 py-2 hover:bg-gray-800 rounded">Why Tadweer</a>
+          <a href="#" class="px-2 py-2 hover:bg-gray-800 rounded">Services</a>
+          <a href="#" class="px-2 py-2 hover:bg-gray-800 rounded">Blog</a>
+          <a href="#" class="px-2 py-2 hover:bg-gray-800 rounded">Contact</a>
+        </div>
+
+      </div>
+    </nav>
+    <Div class="   bg-[url('./home2.jpg')] bg-cover bg-no-repeat bg-center h-[50vh] px-28 py-5 relative justify-items-center ">
+      <h1 class="text-white text-center font-[Oswald] md:text-7xl text-2xl sm:text-2xl absolute md:p-10 ">Recycling Today. Sustaining Tomorrow</h1>
+      <div class="bg-white max-w-6xl mx-auto rounded-xl shadow-lg p-6 md:p-8 -mb-10 absolute bottom-0 ">
+
+        <h2 class="text-green-700 font-semibold mb-4">
+          Find Waste Management Services
+        </h2>
+
+        <form class="flex flex-col md:flex-row gap-4 items-center">
+
+          <!-- Address Input -->
+          <input type="text" placeholder="800 Capitol Street, Houston, Texas 77002"
+            class="w-full md:flex-1 border border-gray-300 rounded-lg px-4 py-3 text-gray-700 focus:outline-none focus:ring-2 focus:ring-green-500" />
+
+          <!-- Select -->
+          <div class="w-full md:w-64 relative">
+            <select
+              class="w-full border border-gray-300 rounded-lg px-4 py-3 pr-10 text-gray-700 focus:outline-none focus:ring-2 focus:ring-green-500 appearance-none">
+              <option selected disabled>For home or business?</option>
+              <option>Home</option>
+              <option>Business</option>
+            </select>
+
+            <!-- Dropdown Arrow -->
+            <span class="absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-gray-500">
+              ▼
+            </span>
+          </div>
+
+          <!-- Button -->
+          <button type="submit"
+            class="w-full md:w-auto bg-green-600 hover:bg-green-700 text-white font-semibold px-8 py-3 rounded-full transition">
+            Get Started
+          </button>
+
+        </form>
+      </div>
+    </Div>
+    <Div class="justify-items-center text-center sm:p-5 lg:p-10 text-center">
+      <h1 class="bg-gradient-to-r from-emerald-900 via-green-700 to-indigo-950 bg-clip-text text-transparent font-[Oswald] text-8xl mt-10 p-5 text-center ">Why Tadweer</h1>
+      <div class="justify-items-center m-4 block md:grid md:grid-cols-2 gap-4 items-center">
+        <div class=" w-100  border overflow-hidden rounded-2xl ">
+          <img src="./why_tadweer.png" alt="">
+        </div>
+        <div>
+          Tadweer is a modern waste management and recycling company committed to transforming waste into valuable resources through sustainable and responsible practices. Rooted in the meaning of its name—Tadweer, which signifies recycling in Arabic—the company focuses on reducing environmental impact by promoting efficient waste collection, segregation, recycling, and cleanup services. By combining innovative processes with eco-conscious values, Tadweer plays an active role in protecting natural resources and supporting cleaner, healthier communities.
+  <br>
+  Driven by a vision of a greener future, Tadweer goes beyond waste disposal to create long-term environmental solutions. The company works closely with communities, businesses, and industries to encourage responsible waste behavior while ensuring compliance with safety and environmental standards. Through dedication, professionalism, and sustainability-focused operations, Tadweer aims to lead the transition toward a circular economy where waste is not an end product, but a new beginning.
+        </div>
+      </div>
+    </Div>
+    <!-- Type of services -->
+       <section class="max-w-7xl mx-auto px-6 py-16">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+      <!-- Card 1 -->
+      <div class="bg-white rounded-xl shadow-md p-8 text-center">
+        <div class="w-28 h-35 mx-auto mb-6 rounded-full bg-[#eef2e8] flex items-center justify-center">
+          <img src="./Residential waste Can.png" alt="Residential Waste" class="w-100 rounded-lg" />
+        </div>
+
+        <h3 class="text-2xl font-semibold text-gray-800 mb-4">
+          Residential Waste Clean-up Service
+        </h3>
+
+        <p class="text-gray-600 mb-6">
+          Tadweer curbside trash and recycling pickup is the best choice for your home,
+          and for the environment.
+        </p>
+
+        <a href="#" class="text-green-700 font-medium underline underline-offset-4 hover:text-green-800">
+          Get Residential Waste Service
+        </a>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white rounded-xl shadow-md p-8 text-center">
+        <div class="w-28 h-40 mx-auto mb-6 rounded-full bg-[#eef2e8] flex items-center justify-center">
+          <img src="./Commercial Cna.png" alt="Commercial Waste" class="w-100 h-50" />
+        </div>
+
+        <h3 class="text-2xl font-semibold text-gray-800 mb-4">
+          Commercial Waste Pickup
+        </h3>
+
+        <p class="text-gray-600 mb-6">
+          Tadweers business trash and recycling pickup is the best choice for your
+          organization, and for the environment.
+        </p>
+
+        <a href="#" class="text-green-700 font-medium underline underline-offset-4 hover:text-green-800">
+          Get Commercial Waste Service
+        </a>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white rounded-xl shadow-md p-8 text-center">
+        <div class="w-28 h-40 mx-auto mb-6 rounded-full bg-[#eef2e8] flex items-center justify-center">
+          <img src="./jumbo.png" alt="Dumpster Rental" class="w-20" />
+        </div>
+
+        <h3 class="text-2xl font-semibold text-gray-800 mb-4">
+          Roll-Off Dumpster Rental
+        </h3>
+
+        <p class="text-gray-600 mb-6">
+          From quick cleanouts to major renovations, Tadweer has a dumpster that's perfect
+          for your project.
+        </p>
+
+        <a href="#" class="text-green-700 font-medium underline underline-offset-4 hover:text-green-800">
+          Rent a Roll-Off Dumpster
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Blog Cards -->
+
+  <div class="max-w-6xl mx-auto space-y-8">
+
+    <!-- Card 1 -->
+    <div class="flex flex-col md:flex-row bg-white rounded-3xl overflow-hidden shadow-lg">
+
+      <!-- Image -->
+      <div class="md:w-1/3">
+        <img src="./Residential Cleanup.png" alt="Recycling Service"
+             class="w-full h-full object-cover">
+      </div>
+
+      <!-- Content -->
+      <div class="p-8 flex flex-col justify-between md:w-2/3">
+
+        <div>
+          <span class="text-sm font-semibold text-green-600">#recycling</span>
+
+          <h2 class="text-2xl font-bold text-gray-900 mt-2">
+            Sustainable Recycling Solutions
+          </h2>
+
+          <p class="text-gray-600 mt-4">
+            Tadweer provides efficient recycling services that transform waste
+            into valuable resources while protecting the environment and reducing landfill impact.
+          </p>
+        </div>
+
+        <!-- Footer -->
+        <div class="flex items-center justify-between mt-6">
+
+          <div class="flex items-center gap-3">
+            <img src="logo.png" class="w-10 h-10 rounded-full" alt="Tadweer">
+            <div>
+              <p class="text-sm font-medium text-gray-800">Tadweer</p>
+              <p class="text-xs text-gray-500">Waste Management Services</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <button class="w-10 h-10 flex items-center justify-center bg-green-600 text-white rounded-full hover:bg-green-700">
+              →
+            </button>
+            <button class="w-10 h-10 flex items-center justify-center border rounded-full text-gray-500 hover:bg-gray-100">
+              ⋯
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 (Dark Theme) -->
+    <div class="flex flex-col md:flex-row bg-gray-900 text-white rounded-3xl overflow-hidden shadow-lg">
+
+      <!-- Image -->
+      <div class="md:w-1/3">
+        <img src="./Commerical Cleanup.png" alt="Cleanup Operations"
+             class="w-full h-full object-cover">
+      </div>
+
+      <!-- Content -->
+      <div class="p-8 flex flex-col justify-between md:w-2/3">
+
+        <div>
+          <span class="text-sm font-semibold text-green-400">#cleanup</span>
+
+          <h2 class="text-2xl font-bold mt-2">
+            Demolition & Site Cleanup Services
+          </h2>
+
+          <p class="text-gray-300 mt-4">
+            From demolition waste to large-scale cleanups, Tadweer ensures
+            safe disposal, sorting, and eco-friendly processing of all materials.
+          </p>
+        </div>
+
+        <!-- Footer -->
+        <div class="flex items-center justify-between mt-6">
+
+          <div class="flex items-center gap-3">
+            <img src="logo.png" class="w-10 h-10 rounded-full" alt="Tadweer">
+            <div>
+              <p class="text-sm font-medium">Tadweer</p>
+              <p class="text-xs text-gray-400">Environmental Solutions</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <button class="w-10 h-10 flex items-center justify-center bg-green-600 rounded-full hover:bg-green-700">
+              →
+            </button>
+            <button class="w-10 h-10 flex items-center justify-center border border-gray-700 rounded-full text-gray-400 hover:bg-gray-800">
+              ⋯
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+   <footer class="bg-green-300 text-center h-10 mt-5 pt-2">
+    Tadweer Waste Management Website- January 2026, All rights Reserved to &reg; Abdullah Muhammed
+
+   </footer>
+
+
+  </Div>
+</body>
+
+</html>
